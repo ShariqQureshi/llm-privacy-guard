@@ -1,0 +1,14 @@
+Hi, please summarise this support ticket and draft a reply to the customer.
+
+Customer: Ahmed Raza
+Email: ahmed.raza@example.com
+Mobile: +92 321 4567890 (alt: 0333-7654321)
+CNIC: 35202-9876543-1
+Account No: 0102 3456 7890 1234
+IBAN: PK36SCBL0000001123456702
+Card used: 5555 5555 5555 4444
+
+He says the transfer failed. Our logs show the request hit 172.16.4.21 with
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhaG1lZCIsInJvbGUiOiJ1c2VyIn0.Zx1aQ8pN3kTqL0vB7mYw2sR5uH9eF4cJ6dG1iK8oP2s
+and the staging config still contains: DB_PASSWORD=Pr0d!Secret#2026
+Connection: Server=sql01;User Id=svc_pay;Password=SvcP@ss99;
